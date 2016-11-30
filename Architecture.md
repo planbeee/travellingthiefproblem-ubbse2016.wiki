@@ -1,4 +1,4 @@
-Welcome to the architecture page of the [Travelling Thief Problem project] (https://github.com/planbeee/travellingthiefproblem-ubbse2016).
+Welcome to the architecture page of the [Travelling Thief Problem] (https://github.com/planbeee/travellingthiefproblem-ubbse2016) project.
 
 
 # Scope of the document
