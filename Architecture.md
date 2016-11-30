@@ -43,7 +43,7 @@ The components' descriptions:
     * We store the citys,items and the best route.
 
 2. Server
-    * Java service - The java service receives the parameters from client or reads from database end sends the best route to client.
+    * Java service - The java service receives the parameters from client or reads from database and sends the best route to client.
 
 3. Web-client
     * View - the static HTML/CSS webpage using Google Maps API served by the Java Service;
