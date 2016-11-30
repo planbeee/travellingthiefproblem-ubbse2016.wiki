@@ -19,7 +19,7 @@ The project consists of the following processes:
 
 1. **Backend** - The Java server calculating the best route.
 2. **Google Maps API** - The Google Maps route calculation.
-3. **Web-based frontend** - a web client displaying information from the server.
+3. **Web-based frontend** - a web client witch takes all the input from the user, shows google api elemnts and displays the route returned from the server.
 
 
 # Communication between processes
@@ -39,7 +39,6 @@ The following diagram presents the main components per process:
 The components' descriptions:
 
 1. Database
-
     * We store the citys,items and the best route.
 
 2. Server
