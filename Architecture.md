@@ -56,3 +56,4 @@ The components' descriptions:
 4. Use Git as version control system.
 5. Host code open-source on gitHub.
 6. Use waffle.io to organize the team.
+7. Web based UI.
