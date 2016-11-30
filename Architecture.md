@@ -26,8 +26,8 @@ The project consists of the following processes:
 ***
 The processes communicate using the following protocols:
 
-* The backend sends many data via java server
-* The webpage is much smart at showing google maps
+* The database is directly managed by Java's mysqlconnector library.
+* The web-client communicate with java server using HTTP protocol.
 
 
 # Components
