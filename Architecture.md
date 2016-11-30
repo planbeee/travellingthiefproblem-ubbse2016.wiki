@@ -17,9 +17,9 @@ The following diagram lays out the process topology of the project:
 ***
 The project consists of the following processes:
 
-1. **Backend** - The Java code calculating the best route
-2. **Google Maps API** - The Google Maps route calculation
-3. **Web-based frontend** - A webpage where all the data is presented to a user
+1. **Backend** - The Java server calculating the best route.
+2. **Google Maps API** - The Google Maps route calculation.
+3. **Web-based frontend** - a web client displaying information from the server.
 
 
 # Communication between processes
