@@ -38,13 +38,13 @@ The following diagram presents the main components per process:
 
 The components' descriptions:
 
-1. Database
+1. **Database**
     * We store the citys,items and the best route.
 
-2. Server
+2. **Server**
     * Java service - The java service receives the parameters from client or reads from database and sends the best route to client in JSON format using HTTP protocol.
 
-3. Web-client
+3. **Web-client**
     * View - the static HTML/CSS webpage using Google Maps API served by the Java Service;
     * Controller - performs calls to Java Service to manage ViewModel and View.
 
