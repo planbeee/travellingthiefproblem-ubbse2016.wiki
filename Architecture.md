@@ -55,4 +55,4 @@ The components' descriptions:
 3. Use MySQL as database.
 4. Use Git as version control system.
 5. Host code open-source on gitHub.
-6. Use waffle.io to organize team.
+6. Use waffle.io to organize the team.
