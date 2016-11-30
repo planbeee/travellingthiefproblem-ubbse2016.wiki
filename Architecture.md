@@ -8,7 +8,7 @@ This document contains the overview of the architecture of the [TravellingThiefP
 
 # Process topology
 ***
-<img src="https://creately.com/diagram/iw4sw7ot/Document+1.png" width="500">
+[[doc/TTP_processtopology.png]]
 
 
 # Processes
