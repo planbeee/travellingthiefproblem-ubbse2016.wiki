@@ -34,8 +34,21 @@ The processes communicate using the following protocols:
 ***
 The following diagram presents the main components per process:
 
-<img src="http://i.stack.imgur.com/LRFrf.png" width="500">
+![](https://github.com/planbeee/travellingthiefproblem-ubbse2016/blob/master/doc/TTP_Components.png)
 
+The components' descriptions:
+
+1. Database
+
+    * We store the citys,items and the best route.
+
+2. Server
+    * Java service - The java service receives the parameters from client or reads from database end sends the best route to client.
+
+3. Web-client
+    * View - the static HTML/CSS webpage using Google Maps API served by the Java Service;
+    * ViewModel - observable JavaScript representation of the model classes in the server;
+    * Controller - performs calls to Java Service to manage ViewModel and View.
 
 # Significant decisions
 ***
