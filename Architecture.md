@@ -1,4 +1,4 @@
-Welcome to the travellingthiefproblem-ubbse2016 wiki! This project is an example for getting away with as much as possible with as little effort as possible.
+Welcome to the travellingthiefproblem-ubbse2016 wiki!
 
 
 # Scope of the document
@@ -47,7 +47,6 @@ The components' descriptions:
 
 3. Web-client
     * View - the static HTML/CSS webpage using Google Maps API served by the Java Service;
-    * ViewModel - observable JavaScript representation of the model classes in the server;
     * Controller - performs calls to Java Service to manage ViewModel and View.
 
 # Significant decisions
