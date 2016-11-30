@@ -8,7 +8,7 @@ This document contains the overview of the architecture of the [TravellingThiefP
 
 # Process topology
 ***
-[doc/TTP_processtopology.png]
+![](https://github.com/planbeee/travellingthiefproblem-ubbse2016/blob/master/doc/TTP_processtopology.png?raw=true)
 
 
 # Processes
