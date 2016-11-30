@@ -39,10 +39,9 @@ The following diagram presents the main components per process:
 
 # Significant decisions
 ***
-1. Use Java
-2. Use Google Maps API
-3. Use javascript
-4. Use Git to version control
+1. Use Java for the backend.
+2. Use Google Maps API.
+3. Use MySQL as database.
+4. Use Git as version control system.
 5. Host code open-source on gitHub.
-6. Use waffle.io to organize team
-7. Go Gluten free
+6. Use waffle.io to organize team.
