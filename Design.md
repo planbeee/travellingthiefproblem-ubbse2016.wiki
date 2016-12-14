@@ -15,16 +15,16 @@ This document contains the overview of the architecture of the [Travelling Thief
 
 # Class-level structure
 ***
-* **Java service**
-1. Algoritmus
-2. GreedyKnapsack
-3. ReadProblem
-4. TravelingSalesman
+1. **Java service**
+    * Algoritmus
+    * GreedyKnapsack
+    * ReadProblem
+    * TravelingSalesman
 
-* **Controller**
-1. what
-2. is
-3. life
+2. **Controller**
+    * what
+    * is
+    * life
 
 
 
