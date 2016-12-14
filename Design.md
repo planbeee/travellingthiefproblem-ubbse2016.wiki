@@ -22,10 +22,16 @@ This document contains the overview of the architecture of the [Travelling Thief
     * TravelingSalesman
 
 2. **Controller**
-    * what
-    * is
-    * life
-
+    * InternalFeatureController
+    * IFeatureService
+    * FeatureService
+    * IFeatureDao
+    * FeatureDaoJdbc
+    * InternalDataTransfer
+    * IAlgorithmService
+    * AlgorithService
+    * IAlgorithmDao
+    * AlgorithmJdbc
 
 
 # Sequence diagram
