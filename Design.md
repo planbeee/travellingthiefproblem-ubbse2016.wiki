@@ -20,6 +20,7 @@ This document contains the overview of the architecture of the [Travelling Thief
 2. GreedyKnapsack
 3. ReadProblem
 4. TravelingSalesman
+
 * **Controller**
 1. what
 2. is
