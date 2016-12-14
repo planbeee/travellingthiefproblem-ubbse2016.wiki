@@ -4,3 +4,20 @@ Welcome to the architecture page of the [Travelling Thief Problem] (https://gith
 # Scope of the document
 ***
 This document contains the overview of the architecture of the [Travelling Thief Problem](https://github.com/planbeee/travellingthiefproblem-ubbse2016) project. It is intended for developers and stakeholders seeking to understand the functionality of the project. It should provide sufficient information for an overview.
+
+
+# Design patterns
+***
+1. **DAO** - Used for the Java server
+2. **** - Used for the Web-based frontend
+3. **** - Used for the code calculating the route
+
+
+# Class-level structure
+***
+
+
+
+
+# Sequence diagram
+***
