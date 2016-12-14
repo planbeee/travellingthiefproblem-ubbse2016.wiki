@@ -9,8 +9,8 @@ This document contains the overview of the architecture of the [Travelling Thief
 # Design patterns
 ***
 1. **DAO** - Used for the Java server
-2. **** - Used for the Web-based frontend
-3. **** - Used for the code calculating the route
+2. **Strategy** - Used for the Web-based frontend
+3. **Singleton** - Used for the code calculating the route
 
 
 # Class-level structure
