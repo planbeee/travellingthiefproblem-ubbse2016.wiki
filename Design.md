@@ -36,5 +36,5 @@ This document contains the overview of the architecture of the [Travelling Thief
 
 # Sequence diagram
 ***
-**Route Selection** - user story nr. 12
+**Route Selection** - __user story nr. 12
 The user puts markers on the map by clicking. The markers contain information about "items" that can be stolen from these locations. The Google Maps API calculates the shortest distance between every point. This information is sent to the controller which formats the information and sends it to the Java service which calculates the best route in order to gather the most expensive "items" and walk the shortest distance. The route is sent back to the controller, which once again formats the data and sends it to the web-based frontend where the optimal route is displayed.
