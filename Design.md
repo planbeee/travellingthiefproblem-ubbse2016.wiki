@@ -16,7 +16,7 @@ This document contains the overview of the architecture of the [Travelling Thief
 # Class-level structure
 ***
 1. **Java service**
-    * Algoritmus
+    * Algorithm
     * GreedyKnapsack
     * ReadProblem
     * TravelingSalesman
@@ -33,6 +33,9 @@ This document contains the overview of the architecture of the [Travelling Thief
     * IAlgorithmDao
     * AlgorithmJdbc
 
+3. **View**
+    * Map
+    * Marker
 
 # Sequence diagram
 ***
